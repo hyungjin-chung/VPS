@@ -1,0 +1,16 @@
+transformers==4.51.3
+Pillow
+opencv-python
+ipython
+requests
+accelerate
+bitsandbytes
+matplotlib
+decord
+pandas
+pyarrow
+nltk
+rouge-score
+sentence-transformers
+scikit-learn
+numpy

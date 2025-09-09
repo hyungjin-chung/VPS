@@ -1,0 +1,12 @@
+.venv
+__pycache__
+content
+results
+# ignore all folders that start with results
+results_*
+debug
+.python-version
+pyproject.toml
+uv.lock
+preprocess_scripts
+visualize_plots
